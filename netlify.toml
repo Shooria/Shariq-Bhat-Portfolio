@@ -1,9 +1,5 @@
-[
-  build
-]
+[build]
   command = "next build"
 
-[[
-  plugins
-]]
+[[plugins]]
   package = "@netlify/plugin-nextjs"
