@@ -101,7 +101,7 @@ export default function Hero() {
           fill
           priority
           sizes="(max-width: 768px) 100vw, 50vw"
-          className="object-cover"
+          className="object-cover" style={{ objectPosition: "50% 15%" }}
         />
         <div className="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-ivory/20 via-transparent to-transparent" />
       </motion.div>

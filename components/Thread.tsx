@@ -3,11 +3,11 @@
 import { motion, useScroll, useSpring } from "framer-motion";
 
 /**
- * Signature element. A single hairline runs behind the entire page; a
- * champagne-gold fill draws itself down that line in step with scroll
- * position. It is the visual thread that ties Journey, Experience,
- * Achievements and Philosophy into one continuous relationship — the
- * throughline of the site's whole narrative.
+ * Signature element. A hairline runs behind the content sections (starting
+ * below the Hero, which is full-bleed photography and shouldn't be crossed
+ * by it); a champagne-gold fill draws itself down that line in step with
+ * scroll position, tying Journey, Experience, Achievements and Philosophy
+ * into one continuous visual thread.
  */
 export default function Thread() {
   const { scrollYProgress } = useScroll();
@@ -18,7 +18,10 @@ export default function Thread() {
   });
 
   return (
-    <div className="thread-track hidden md:block" aria-hidden="true">
+    <div
+      className="thread-track hidden md:block top-[100vh] z-0"
+      aria-hidden="true"
+    >
       <motion.div className="thread-fill h-full" style={{ scaleY }} />
     </div>
   );
