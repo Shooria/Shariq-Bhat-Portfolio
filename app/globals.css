@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: "Cormorant Garamond", serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html,
+body {
+  background-color: #F7F3EC;
+  color: #28241F;
+}
+
+body {
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #B08D57;
+  color: #F7F3EC;
+}
+
+.eyebrow {
+  font-family: var(--font-inter);
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #B08D57;
+  font-weight: 500;
+}
+
+.hairline {
+  border-color: #D9CFBE;
+}
+
+/* Focus visibility for accessibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #B08D57;
+  outline-offset: 4px;
+}
+
+/* Signature element: the Thread — a single champagne line that draws itself
+   down the page as the visitor scrolls, connecting every chapter of the
+   story the way one relationship leads to the next. */
+.thread-track {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: #D9CFBE;
+  transform: translateX(-50%);
+}
+
+.thread-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to bottom, #B08D57, #C9A96E);
+  transform-origin: top;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
